@@ -17,10 +17,10 @@ The current implementation expects valid plans and does not validate the input.
 ]
 ```
 
-An URL query can be used to load an online JSON file, [limited to GitHub](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing).
+An URL query can be used to load an online JSON file, [limited by CORS policy](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing).
 
 ```
-https://maumagnaguagno.github.io/Classical_Plan_Viewer?from=https://maumagnaguagno.github.io/Classical_Plan_Viewer/plan.json
+https://maumagnaguagno.github.io/Classical_Plan_Viewer?from=/Classical_Plan_Viewer/plan.json
 ```
 
 This project is the counterpart of [HTN Plan Viewer](../../../HTN_Plan_Viewer).
